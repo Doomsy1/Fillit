@@ -13,7 +13,7 @@ A Windows 11 system-wide autocomplete tool powered by LLMs. Type in any applicat
 
 1. **Clone the repository**
    ```bash
-   git clone https://github.com/yourusername/Fillit.git
+   git clone https://github.com/ariobarin/Fillit.git
    cd Fillit
    ```
 
